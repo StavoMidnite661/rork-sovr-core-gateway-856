@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.example.sovrcore'
+    compileSdk 33
+    defaultConfig {
+        applicationId "com.example.sovrcore"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+
+    composeOptions {
+        kotlinCompilerExtensionVersion '1.5.0'
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.0'
+    implementation 'androidx.activity:activity-ktx:1.8.0'
+    implementation 'androidx.compose.ui:ui:2023.10.01'
+    implementation 'androidx.compose.material3:material3:2023.10.01'
+    implementation 'androidx.compose.ui:ui-tooling-preview:2023.10.01'
+    implementation "androidx.compose.material:material-icons-core:2023.10.01"
+    // Optional: if using Glide etc, but we pack our own assets
+}

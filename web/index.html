@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOVR Core – Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Navigation -->
+  <nav id="nav" style="display:flex;gap:1rem;margin-bottom:1rem;">
+    <button data-section="kpi">KPI</button>
+    <button data-section="health">Health</button>
+    <button data-section="feed">Feed</button>
+    <button data-section="ledger">Ledger</button>
+    <button data-section="chain">Chain</button>
+    <button data-section="topology">Topology</button>
+    <button data-section="settings">Settings</button>
+  </nav>
+
+  <!-- Sections (initially hidden via CSS) -->
+  <section id="kpi" style="display:none;"></section>
+  <section id="health" style="display:none;"></section>
+  <section id="feed" style="display:none;"></section>
+  <section id="ledger" style="display:none;"></section>
+  <section id="chain" style="display:none;"></section>
+  <section id="topology" style="display:none;"></section>
+  <section id="settings" style="display:none;"></section>
+
+  <script src="app.js"></script>
+</body>
+</html>

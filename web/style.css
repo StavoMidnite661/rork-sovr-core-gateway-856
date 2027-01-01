@@ -1,0 +1,102 @@
+/* Obsidian operator‑console palette */
+:root {
+  --bg: #06080A;
+  --surface: #0C0F13;
+  --surface-elevated: #111521;
+  --border: rgba(255,255,255,0.06);
+  --border-strong: rgba(255,255,255,0.12);
+
+  --emerald: #10E0A0;
+  --emerald-dim: rgba(16,224,160,0.18);
+  --gold: #E0B341;
+  --amber: #FBA400;
+  --crimson: #FE5663;
+  --violet: #7360FE;
+  --cyan: #3CE2F5;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255,255,255,0.62);
+  --text-tertiary: rgba(255,255,255,0.38);
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* background starfield */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(at 30% 20%, rgba(16,224,160,0.10), transparent 60%),
+    radial-gradient(at 70% 80%, rgba(224,179,65,0.06), transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* layout */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* pill */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--emerald-dim);
+  color: var(--emerald);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* section label */
+.section-label {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+/* KPI grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.kpi-card {
+  background: var(--surface-elevated);
+  border-radius: 12px;
+  padding: 0.8rem;
+  text-align: left;
+}
+.kpi-card .label { font-size: 0.75rem; color: var(--text-tertiary); margin-bottom: 0.3rem; }
+.kpi-card .value { font-size: 1.5rem; font-weight: 700; }
+.kpi-card .trend { font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.2rem; }
+
+/* table */
+.table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+.table th, .table td { padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+.table th { color: var(--text-tertiary); font-size: 0.75rem; }
